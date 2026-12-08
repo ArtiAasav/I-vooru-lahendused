@@ -21,10 +21,10 @@ __declspec(dllexport) void* main(void* p)
     
     while(1){
         RGBLED_SetValue(255, 0, 0);
-        DelayAprox10Us(500000);
+        DelayAprox10Us(100);
         RGBLED_SetValue(0, 255, 0);
-        DelayAprox10Us(500000);
+        DelayAprox10Us(100);
         RGBLED_SetValue(0, 0, 255);
-        DelayAprox10Us(500000);
+        DelayAprox10Us(100);
     }
 }
