@@ -18,13 +18,13 @@ __declspec(dllexport) void* main(void* p)
 {
     // Initialize here.
     RGBLED_Init();
-    BTN_Init();
-    SWT_Init();
     
-    int num, value = 0;
-
     while(1){
-        // Your code goes here.
-
+        RGBLED_SetValue(255, 0, 0);
+        DelayAprox10Us(500000);
+        RGBLED_SetValue(0, 255, 0);
+        DelayAprox10Us(500000);
+        RGBLED_SetValue(0, 0, 255);
+        DelayAprox10Us(500000);
     }
 }
