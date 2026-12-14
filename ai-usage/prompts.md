@@ -193,6 +193,3 @@ kirjuta selle koodi jaoks ülesande vormis tekst
 ### Vastus
 
 ex4) Mikrokontrolleril on RGB LED, mis võimaldab näidata erinevaid värve segades kokku punast, rohelist ja sinist. Tee kood, mis muudab RGB LED värvi punase, rohelise ja sinise vahel tsüklis nii, et üleminekud on sujuvad: värv ei hüppa ühelt teisele, vaid muutub järk-järgult. Värvimuutuse kiirust saab muuta lülitite 0, 1 ja 2 abil: kõik kolm lülitit all annavad kõige aeglasema muutuse ja kõik kolm üleval kõige kiirema. Kiiruse muutmine peab mõjuma kohe, ka keset värvi üleminekut. Lahenda ülesanne microcontroller_simulator_3.3/ex4.c faili.
-            d = 2 + (7 - n) * 4;
-            RGBLED_SetValue(i, 0, 255 - i);
-           
