@@ -19,12 +19,25 @@ __declspec(dllexport) void* main(void* p)
     // Initialize here.
     RGBLED_Init();
     
+    int i;
+
     while(1){
-        RGBLED_SetValue(255, 0, 0);
-        DelayAprox10Us(100);
-        RGBLED_SetValue(0, 255, 0);
-        DelayAprox10Us(100);
-        RGBLED_SetValue(0, 0, 255);
-        DelayAprox10Us(100);
+       // punane -> roheline
+        for (i = 0; i < 255; i++) {
+            RGBLED_SetValue(255 - i, i, 0);
+            DelayAprox10Us(10);
+        }
+
+        // roheline -> sinine
+        for (i = 0; i < 255; i++) {
+            RGBLED_SetValue(0, 255 - i, i);
+            DelayAprox10Us(10);
+        }
+
+        // sinine -> punane
+        for (i = 0; i < 255; i++) {
+            RGBLED_SetValue(i, 0, 255 - i);
+            DelayAprox10Us(10);
+        }
     }
 }

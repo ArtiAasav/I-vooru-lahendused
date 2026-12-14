@@ -17,14 +17,30 @@ and you are executing the command in the folder "microcontroller_simulator_3.3"
 __declspec(dllexport) void* main(void* p)
 {
     // Initialize here.
-    RGBLED_Init();
     BTN_Init();
-    SWT_Init();
+    BZR_Init();
     
     int num, value = 0;
 
     while(1){
-        // Your code goes here.
-
+        
+        if(BTN_GetValue('l')){
+            BZR_SetValue(200, 500, 1);
+        } 
+        else if(BTN_GetValue('u')){
+            BZR_SetValue(400, 500, 1);
+        } 
+        else if(BTN_GetValue('r')){
+            BZR_SetValue(600, 500, 1);
+        } 
+        else if(BTN_GetValue('d')){
+            BZR_SetValue(800, 500, 1);
+        } 
+        else if(BTN_GetValue('c')){
+            BZR_SetValue(1000, 500, 1);
+        } 
+        else {
+            BZR_SetValue(200, 500, 0);   // vaikus
+        }
     }
 }
